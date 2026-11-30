@@ -566,7 +566,7 @@
 							<h3 class="jp-relatedposts-headline"><em>{{ section.settings.related_posts_heading | default: 'Related' }}</em></h3>
 							<div class="jp-relatedposts-items jp-relatedposts-items-minimal jp-relatedposts-grid">
 								{%- assign related_index = 0 -%}
-								{%- for article in blog_handle.articles limit: max_related_posts -%}
+								{%- assign picked_articles = product.metafields.custom.related_articles.value -%}{%- if picked_articles != blank -%}{%- assign related_source = picked_articles -%}{%- else -%}{%- assign related_source = blog_handle.articles -%}{%- endif -%}{%- for article in related_source limit: max_related_posts -%}
 									<p class="jp-relatedposts-post jp-relatedposts-post{{ related_index }}" data-post-id="{{ article.id }}" data-post-format="false">
 										<span class="jp-relatedposts-post-title">
 											<a class="jp-relatedposts-post-a" href="{{ article.url }}" title="{{ article.title | escape }}" data-origin="{{ product.id }}" data-position="{{ related_index }}">
