@@ -41,7 +41,7 @@
         "heading": "CEREMONIAL CACAO",
         "heading_tag": "h1",
         "text_line_1": "Sustained energy. Uplifted mood. Nourished body.",
-        "text_line_2": "A magical drinking chocolate made from 100% pure, organic cacao.",
+        "text_line_2": "A magical drinking chocolate made from 100% pure cacao, grown organically.",
         "button_label": "Shop CACAO",
         "button_link": "",
         "button_2_label": "",
@@ -105,7 +105,7 @@
         "item_Y4A8QC": {
           "type": "item",
           "settings": {
-            "title": "Organic",
+            "title": "Grown Organically",
             "link": ""
           }
         },
@@ -157,7 +157,7 @@
       ],
       "name": "Spaced multicolumn",
       "settings": {
-        "heading": "Directly Traded with Small Organic Family Farms",
+        "heading": "Directly Traded with One Family Farm in Peru",
         "title_size": 36,
         "title_size_mobile": 28,
         "title_color": "#000000",
@@ -244,8 +244,8 @@
           "type": "column",
           "settings": {
             "icon": "shopify:\/\/shop_images\/Icon_PureCacao.svg",
-            "title": "Pure Organic Cacao",
-            "text": "Made from minimally processed organic cacao beans and nothing else. Just combine our cacao discs with hot liquid for an easy-to-make, decadent cup of cacao.",
+            "title": "Pure Cacao",
+            "text": "Made from minimally processed cacao beans and nothing else. Just combine our cacao discs with hot liquid for an easy-to-make, decadent cup of cacao.",
             "button_label": "Shop Now",
             "link": ""
           }
@@ -254,7 +254,7 @@
           "type": "column",
           "settings": {
             "icon": "shopify:\/\/shop_images\/Icon_EnhancedCacao.svg",
-            "title": "Botanical Organic Cacao",
+            "title": "Botanical Cacao",
             "text": "We grind the highest quality superfoods into our pure cacaos. Cacao is the optimal delivery mechanism for superfoods because it boosts circulation and is vasodilating.",
             "button_label": "Shop Now",
             "link": ""
@@ -342,7 +342,7 @@
         "heading": "ENERGY MATTERS",
         "heading_tag": "h2",
         "text_line_1": "Cacao is medicine, not candy. When we treat it as such, we give back to the Earth and the communities that we source from. We are committed to a business model that stewards the Earth and brings abundant wellness and prosperity to all we work with.",
-        "text_line_2": "A magical drinking chocolate made from 100% pure, organic cacao.",
+        "text_line_2": "A magical drinking chocolate made from 100% pure cacao, grown organically.",
         "button_label": "About US",
         "button_link": "",
         "button_2_label": "Our Mission",
