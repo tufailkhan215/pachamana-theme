@@ -607,6 +607,396 @@
         "cta2_link": "/pages/bulk",
         "contact_line": "support@pachamana.com · Grass Valley, California"
       }
+    },
+    "stockists": {
+      "type": "pm-stockist-map",
+      "blocks": {
+        "store_01": {
+          "type": "store",
+          "settings": {
+            "name": "Mana Foods",
+            "place": "Paia, HI",
+            "kind": "market",
+            "lat": "20.9153",
+            "lng": "-156.3801"
+          }
+        },
+        "store_02": {
+          "type": "store",
+          "settings": {
+            "name": "Down to Earth",
+            "place": "Kahului, HI",
+            "kind": "market",
+            "lat": "20.8826",
+            "lng": "-156.455"
+          }
+        },
+        "store_03": {
+          "type": "store",
+          "settings": {
+            "name": "Down to Earth",
+            "place": "Pearlridge, Aiea, HI",
+            "kind": "market",
+            "lat": "21.3823",
+            "lng": "-157.9376"
+          }
+        },
+        "store_04": {
+          "type": "store",
+          "settings": {
+            "name": "California Organics",
+            "place": "Nevada City, CA",
+            "kind": "market",
+            "lat": "39.2523",
+            "lng": "-121.0254"
+          }
+        },
+        "store_05": {
+          "type": "store",
+          "settings": {
+            "name": "Sunrise Natural Foods",
+            "place": "Auburn, CA",
+            "kind": "market",
+            "lat": "38.9341",
+            "lng": "-121.0906"
+          }
+        },
+        "store_06": {
+          "type": "store",
+          "settings": {
+            "name": "Mi Mariposa Natural Foods",
+            "place": "Copperopolis, CA",
+            "kind": "market",
+            "lat": "37.9718",
+            "lng": "-120.6518"
+          }
+        },
+        "store_07": {
+          "type": "store",
+          "settings": {
+            "name": "Taos Food Co-op",
+            "place": "Taos, NM",
+            "kind": "market",
+            "lat": "36.412",
+            "lng": "-105.5694"
+          }
+        },
+        "store_08": {
+          "type": "store",
+          "settings": {
+            "name": "Sundance Natural Foods",
+            "place": "Eugene, OR",
+            "kind": "market",
+            "lat": "44.0332",
+            "lng": "-123.0814"
+          }
+        },
+        "store_09": {
+          "type": "store",
+          "settings": {
+            "name": "Georgetown Market",
+            "place": "Indianapolis, IN",
+            "kind": "market",
+            "lat": "39.8348",
+            "lng": "-86.2435"
+          }
+        },
+        "store_10": {
+          "type": "store",
+          "settings": {
+            "name": "West Village Market",
+            "place": "Asheville, NC",
+            "kind": "market",
+            "lat": "35.5785",
+            "lng": "-82.5942"
+          }
+        },
+        "store_11": {
+          "type": "store",
+          "settings": {
+            "name": "Nuts 'n Berries",
+            "place": "Atlanta, GA",
+            "kind": "market",
+            "lat": "33.868",
+            "lng": "-84.3357"
+          }
+        },
+        "store_12": {
+          "type": "store",
+          "settings": {
+            "name": "Health Unlimited",
+            "place": "Atlanta, GA",
+            "kind": "market",
+            "lat": "33.8149",
+            "lng": "-84.3097"
+          }
+        },
+        "store_13": {
+          "type": "store",
+          "settings": {
+            "name": "The Local Grocer",
+            "place": "Intervale, NH",
+            "kind": "market",
+            "lat": "44.0679",
+            "lng": "-71.1437"
+          }
+        },
+        "store_14": {
+          "type": "store",
+          "settings": {
+            "name": "Dragon's Den Herb Shop",
+            "place": "Makawao, HI",
+            "kind": "shop",
+            "lat": "20.8542",
+            "lng": "-156.3103"
+          }
+        },
+        "store_15": {
+          "type": "store",
+          "settings": {
+            "name": "Bee Chi Apothecary",
+            "place": "Kailua-Kona, HI",
+            "kind": "shop",
+            "lat": "19.637",
+            "lng": "-155.984"
+          }
+        },
+        "store_16": {
+          "type": "store",
+          "settings": {
+            "name": "Levity",
+            "place": "Nevada City, CA",
+            "kind": "shop",
+            "lat": "39.2626",
+            "lng": "-121.0187"
+          }
+        },
+        "store_17": {
+          "type": "store",
+          "settings": {
+            "name": "Garnish",
+            "place": "Nevada City, CA",
+            "kind": "shop",
+            "lat": "39.2626",
+            "lng": "-121.0187"
+          }
+        },
+        "store_18": {
+          "type": "store",
+          "settings": {
+            "name": "Studio Omari",
+            "place": "Nevada City, CA",
+            "kind": "shop",
+            "lat": "39.2626",
+            "lng": "-121.0187"
+          }
+        },
+        "store_19": {
+          "type": "store",
+          "settings": {
+            "name": "Om Gallery",
+            "place": "Santa Cruz, CA",
+            "kind": "shop",
+            "lat": "36.9728",
+            "lng": "-122.0259"
+          }
+        },
+        "store_20": {
+          "type": "store",
+          "settings": {
+            "name": "Chocolate Dispensary",
+            "place": "Los Angeles, CA",
+            "kind": "shop",
+            "lat": "34.0808",
+            "lng": "-118.255"
+          }
+        },
+        "store_21": {
+          "type": "store",
+          "settings": {
+            "name": "Sanas Natura",
+            "place": "Issaquah, WA",
+            "kind": "shop",
+            "lat": "47.5752",
+            "lng": "-122.0365"
+          }
+        },
+        "store_22": {
+          "type": "store",
+          "settings": {
+            "name": "The Plant Ally",
+            "place": "Leavenworth, WA",
+            "kind": "shop",
+            "lat": "47.5954",
+            "lng": "-120.6593"
+          }
+        },
+        "store_23": {
+          "type": "store",
+          "settings": {
+            "name": "Nelipot Tea Shop",
+            "place": "Brownsville, TX",
+            "kind": "shop",
+            "lat": "25.9024",
+            "lng": "-97.4982"
+          }
+        },
+        "store_24": {
+          "type": "store",
+          "settings": {
+            "name": "Tweedle D's",
+            "place": "Yellow Springs, OH",
+            "kind": "shop",
+            "lat": "39.8049",
+            "lng": "-83.8893"
+          }
+        },
+        "store_25": {
+          "type": "store",
+          "settings": {
+            "name": "Canopy Healing Center",
+            "place": "Pasadena, CA",
+            "kind": "studio",
+            "lat": "34.1477",
+            "lng": "-118.1442"
+          }
+        },
+        "store_26": {
+          "type": "store",
+          "settings": {
+            "name": "Island Yoga Studio",
+            "place": "Naples, FL",
+            "kind": "studio",
+            "lat": "26.1422",
+            "lng": "-81.7943"
+          }
+        },
+        "store_27": {
+          "type": "store",
+          "settings": {
+            "name": "Alive & Well",
+            "place": "Maui, HI",
+            "kind": "market",
+            "lat": "20.8748",
+            "lng": "-156.453"
+          }
+        },
+        "store_28": {
+          "type": "store",
+          "settings": {
+            "name": "Mountain Marketplace",
+            "place": "Deerfield, MA",
+            "kind": "market",
+            "lat": "42.5437",
+            "lng": "-72.6047"
+          }
+        },
+        "store_29": {
+          "type": "store",
+          "settings": {
+            "name": "Be Natural Market",
+            "place": "Boone, NC",
+            "kind": "market",
+            "lat": "36.2015",
+            "lng": "-81.6571"
+          }
+        },
+        "store_30": {
+          "type": "store",
+          "settings": {
+            "name": "Remedy Garden Apothecary",
+            "place": "Nevada City, CA",
+            "kind": "shop",
+            "lat": "39.2626",
+            "lng": "-121.0187"
+          }
+        },
+        "store_31": {
+          "type": "store",
+          "settings": {
+            "name": "Rabbit Hole Wellness Bar",
+            "place": "Pleasant Grove, UT",
+            "kind": "shop",
+            "lat": "40.3614",
+            "lng": "-111.7216"
+          }
+        },
+        "store_32": {
+          "type": "store",
+          "settings": {
+            "name": "The Lantern",
+            "place": "Los Angeles, CA",
+            "kind": "shop",
+            "lat": "34.1",
+            "lng": "-118.36"
+          }
+        },
+        "store_33": {
+          "type": "store",
+          "settings": {
+            "name": "Soul Space Collective",
+            "place": "Nevada City, CA",
+            "kind": "studio",
+            "lat": "39.2626",
+            "lng": "-121.0187"
+          }
+        },
+        "store_34": {
+          "type": "store",
+          "settings": {
+            "name": "Hal Hatha Yoga",
+            "place": "London, UK",
+            "kind": "studio",
+            "lat": "51.62",
+            "lng": "-0.1"
+          }
+        }
+      },
+      "block_order": [
+        "store_01",
+        "store_02",
+        "store_03",
+        "store_04",
+        "store_05",
+        "store_06",
+        "store_07",
+        "store_08",
+        "store_09",
+        "store_10",
+        "store_11",
+        "store_12",
+        "store_13",
+        "store_14",
+        "store_15",
+        "store_16",
+        "store_17",
+        "store_18",
+        "store_19",
+        "store_20",
+        "store_21",
+        "store_22",
+        "store_23",
+        "store_24",
+        "store_25",
+        "store_26",
+        "store_27",
+        "store_28",
+        "store_29",
+        "store_30",
+        "store_31",
+        "store_32",
+        "store_33",
+        "store_34"
+      ],
+      "settings": {
+        "heading": "Where Our Cacao Lives",
+        "subheading": "Natural food stores, apothecaries and studios around the country already carry Pacha Mana.",
+        "show_links": false,
+        "page_style": true,
+        "bg_color": "#f9f2ef",
+        "eyebrow": "On Shelves"
+      },
+      "disabled": true
     }
   },
   "order": [
@@ -619,6 +1009,7 @@
     "products",
     "story",
     "regions",
+    "stockists",
     "faq",
     "cta"
   ]

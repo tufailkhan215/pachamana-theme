@@ -136,11 +136,16 @@
       "settings": {
         "section_label": "Content block"
       }
+    },
+    "pm-prep-steps": {
+      "type": "pm-prep-steps",
+      "settings": {}
     }
   },
   "order": [
     "17737971595d147774",
     "main",
+    "pm-prep-steps",
     "177266672852689cf3",
     "format-comparison",
     "product-recommendations",
